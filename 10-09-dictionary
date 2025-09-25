@@ -1,0 +1,9 @@
+#DICTIONARY -> LIST
+student = {'name':'varsha','age':20,'grade':'A'}
+values_list = list(student.values())
+print(values_list)
+
+#DICTIONARY ->LIST OF ITEMS(tuples of key value pairs)
+student = {'name':'varsha','age':20}
+items_list = list(student.items())
+print(items_list)
